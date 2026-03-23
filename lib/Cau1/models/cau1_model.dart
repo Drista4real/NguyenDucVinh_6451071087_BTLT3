@@ -1,0 +1,2 @@
+class Cau1Model {
+}
